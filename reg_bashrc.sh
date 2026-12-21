@@ -44,3 +44,5 @@ alias oclip='xclip -selection clipboard -o'
 alias bunwatch='bun build --outdir . --watch'
 alias bunwatch1='bun build --outdir . --watch --target=browser --format=iife'
 
+
+export DISTCC_HOSTS="192.168.1.185/15,lzo"
